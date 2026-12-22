@@ -1,4 +1,4 @@
-# ¡Hola! Soy José Carlos De La Garza Paz 👋
+# Soy José Carlos De La Garza Paz
 
 **Egresado de Ingeniería Mecatrónica (TecNM / ITM)** · *100% materias acreditadas (plan de 9 semestres) · Prom. 89.84 · En titulación por Residencia Profesional*
 
@@ -6,7 +6,7 @@ Conecto la **ingeniería física** con el **software, la automatización industr
 
 ---
 
-## 🛠️ Stack Técnico y Herramientas
+## Stack Técnico y Herramientas
 
 - **Control, Robótica y Simulación:** MATLAB/Simulink, Control Robusto $H_\infty$ (`mixsyn`, `ode45`), observadores Takagi-Sugeno, LMIs, Diagnóstico de Fallas (FDI), simulación HIL, fundamentos de ROS2.
 - **Automatización Industrial, SCADA e IoT:** **RSLinx OPC Server**, PLC Allen-Bradley, HMI (*FactoryTalk View / PanelView 600*), **ESP32 / ESP-NOW**.
@@ -16,7 +16,7 @@ Conecto la **ingeniería física** con el **software, la automatización industr
 
 ---
 
-## 🚀 Repositorios Destacados (7 Proyectos)
+## Repositorios Destacados (7 Proyectos)
 
 | Repositorio | Área | Descripción |
 | :--- | :--- | :--- |
@@ -35,7 +35,7 @@ Conecto la **ingeniería física** con el **software, la automatización industr
 
 ---
 
-## 📜 Certificaciones Verificadas
+## Certificaciones Verificadas
 
 - **IBM SkillsBuild Data Analytics Certificate** (Dic. 2026 — avalado por ACE por 8 créditos universitarios)
 - **Artificial Intelligence Fundamentals** — IBM SkillsBuild (Oct. 2026)
@@ -44,7 +44,7 @@ Conecto la **ingeniería física** con el **software, la automatización industr
 
 ---
 
-## 📫 Contacto
+## Contacto
 
 - **Correo:** `jcdelagarza.ing@gmail.com`
 - **LinkedIn:** [linkedin.com/in/josé-carlos-de-la-garza-aa5194398](https://www.linkedin.com/in/jos%C3%A9-carlos-de-la-garza-aa5194398/)
