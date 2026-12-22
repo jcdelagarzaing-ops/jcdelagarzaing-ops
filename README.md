@@ -30,7 +30,7 @@ Conecto la **ingeniería física** con el **software, la automatización industr
 
 ### Otros logros técnicos y académicos
 - **Artículo Científico AMCA 2026:** Diagnóstico de Fallas (FDI) en biorreactor CSTR mediante observadores difusos Takagi-Sugeno y LMIs en MATLAB.
-- **POLARIS — SpaceFest 2026 (Brownsville, TX) & UTRGV:** Plataforma *WaterZilla*, diseño mecánico/estructural de *Bravo II* (*HidroChallenge*), CanSats *Aspiral-124* / *ESPAGUETTI-1* y posicionador de antena para UTRGV.
+- **POLARIS — SpaceFest 2026 (Brownsville, TX) & UTRGV:** Plataforma *WaterZilla*, diseño mecánico/estructural de *Bravo II* (*HidroChallenge*), CanSat *Delka-1* y posicionador de antena para UTRGV.
 - **KEMET Corporation (Six Sigma & Lean):** Optimización de línea de 11 procesos (**8 → 6 operadores/turno**, **-25% scrap**), rediseño de layout industrial y VSM integral (~30 procesos).
 
 ---
